@@ -1,0 +1,43 @@
+{
+  "dataset": "UCI Default of Credit Card Clients (dataset id 350)",
+  "rows": 30000,
+  "features": 23,
+  "train_rows": 24000,
+  "test_rows": 6000,
+  "test_size": 0.2,
+  "random_state": 42,
+  "positive_class": "Default (1)",
+  "classification_threshold": 0.5,
+  "xgboost_scale_pos_weight": 3.520625353173856,
+  "best_model_by_test_roc_auc": "XGBoost",
+  "metrics": [
+    {
+      "Model": "XGBoost",
+      "Accuracy": 0.7645,
+      "Precision": 0.4752873563218391,
+      "Recall": 0.6232102486812359,
+      "F1-score": 0.5392892076948158,
+      "ROC-AUC": 0.7773911151799423
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.794,
+      "Precision": 0.5346007604562738,
+      "Recall": 0.5297663903541824,
+      "F1-score": 0.5321725965177896,
+      "ROC-AUC": 0.7675116121070055
+    },
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.6796666666666666,
+      "Precision": 0.36724676483712626,
+      "Recall": 0.6201959306706858,
+      "F1-score": 0.461322869955157,
+      "ROC-AUC": 0.7081149369197677
+    }
+  ],
+  "cross_validation_file": "cross_validation_5fold_metrics.csv",
+  "fairness_subgroup_file": "fairness_subgroup_metrics.csv",
+  "fairness_group_gaps_file": "fairness_group_gaps.csv",
+  "note": "Metrics belong to this specific hold-out experiment; they are not guaranteed future performance."
+}
